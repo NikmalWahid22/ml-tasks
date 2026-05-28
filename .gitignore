@@ -1,0 +1,24 @@
+# Dataset & ZIP (terlalu besar)
+dataset/
+checkpoints/
+logs/
+archive.zip
+
+# Output gambar
+*.png
+*.jpg
+*.jpeg
+
+# Model & hasil
+*.h5
+tugas3_results.json
+
+# Python cache
+__pycache__/
+*.pyc
+.env
+venv/
+
+# Sistem
+.DS_Store
+Thumbs.db
